@@ -74,4 +74,11 @@ Useful when:
 ## c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? 
 
 
-answer here
+- CIS Controls
+CIS Controls is a free list of practical security steps, and it has three groups depending on how big your company and your risk are (upguard). It's easy to start with for small companies, but it's more a checklist and doesn't say much about management and people.
+
+- ISO 27001
+ISO 27001 is an international standard, and you get a certificate you can show to customers. But it's expensive, from $35k to almost $100k, and it needs audits every year (secureframe).
+
+- Kybermittari vs others
+Kybermittari is free, in Finnish, and you can compare with other Finnish organisations. But there is no certificate, and the result is only as honest as the people who answer.
