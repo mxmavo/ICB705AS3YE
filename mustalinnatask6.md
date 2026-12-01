@@ -68,7 +68,7 @@ Useful when:
 - People with different jobs talk together and find real problems
 - The list of things to improve becomes real tasks with owners and dates
 - It's repeated every year, so you can see progress
-- The target level fits the company. A small bakery doesn't need level 3
+- The target level is used for proper company size
 
 
 ## c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? 
