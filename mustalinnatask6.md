@@ -14,7 +14,7 @@ Kybermittari (Cybermeter) is a free national cybersecurity assessment framework 
 
 
 
-a) Make-belief analysis. Write a short story for choosing a couple of subpoints in Kybermittari. 
+## a) Make-belief analysis. Write a short story for choosing a couple of subpoints in Kybermittari. 
 
 
 Makealeipa Oy, a bakery chain with 40 workers and an online shop.
@@ -30,13 +30,13 @@ Miska, CFO
 
 
 
-b) Sucks or succeeds. How could Kybermittari process be really useless? How could it be really useful? 
+## b) Sucks or succeeds. How could Kybermittari process be really useless? How could it be really useful? 
 
 
 answer here
 
 
-c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? 
+## c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? 
 
 
 answer here
