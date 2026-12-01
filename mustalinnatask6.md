@@ -17,7 +17,16 @@ Kybermittari (Cybermeter) is a free national cybersecurity assessment framework 
 a) Make-belief analysis. Write a short story for choosing a couple of subpoints in Kybermittari. 
 
 
-answer here
+Makealeipa Oy, a bakery chain with 40 workers and an online shop.
+Domain: ACCESS, objective 1, practices 1a–1e.
+
+People:
+Mirja, CEO
+Mikko, IT admin
+Leena, HR manager
+Miska, CFO
+
+
 
 
 
