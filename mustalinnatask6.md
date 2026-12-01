@@ -56,7 +56,19 @@ Mirja: Good. Next time we should reach level 1
 ## b) Sucks or succeeds. How could Kybermittari process be really useless? How could it be really useful? 
 
 
-answer here
+Useless when:
+
+- Answers are too positive
+- People fill it in only to get a number, and nobody uses the result
+- Only IT people join
+- It's done once and never again
+
+Useful when:
+
+- People with different jobs talk together and find real problems
+- The list of things to improve becomes real tasks with owners and dates
+- It's repeated every year, so you can see progress
+- The target level fits the company. A small bakery doesn't need level 3
 
 
 ## c) Competition. What approaches, models or tools could compete with Kybermittari? Are there any benefits or downsides for those? 
