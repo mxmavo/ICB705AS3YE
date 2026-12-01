@@ -29,6 +29,29 @@ Miska, CFO
 ![Makealeipa](kybermittari_access_screenshot.png)
 
 
+Mirja: Today we check ACCESS 1a to 1e. Does every worker have their own account?
+Mikko: Yes. Only the oven computer has a shared one, and that is allowed. So 1a is fully done.
+
+Mirja: What about passwords and key cards?
+Mikko: Everyone gets them, but summer workers sometimes share one card
+Miska: Then 1b is mostly done.
+
+Mirja: Do we remove accounts when people leave?
+Leena: I email IT, but sometimes I forget
+Mikko: Last month I found three old workers who could still log in
+Miska: That is a business risk. They could see our prices
+Mirja: So 1c is only partly done
+
+Mikko: Password rules are mostly fine, but the oldshop system has none. So 1d is mostly done
+Mikko: And I don't check the user list regularly. 1e is not done
+
+Mikko: The tool gives us level0
+Miska: Why? Most answers were good
+Mikko: Level 1 needs 1a, 1b and 1c all done, and 1c is only partly done
+Leena: Then I'll make a checklist for people leaving, signed by HR and IT
+Miska: It's cheap so I approve
+Mirja: Good. Next time we should reach level 1
+
 
 ## b) Sucks or succeeds. How could Kybermittari process be really useless? How could it be really useful? 
 
