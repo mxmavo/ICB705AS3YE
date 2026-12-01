@@ -26,7 +26,7 @@ Mikko, IT admin
 Leena, HR manager
 Miska, CFO
 
-
+![Makealeipa](kybermittari_access_screenshot.png.png)
 
 
 
