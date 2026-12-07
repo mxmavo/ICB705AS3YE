@@ -101,6 +101,5 @@ Visitors
 - Python as glue, not computer science. Small useful tools every week
 - Homelab teaches troubleshooting. In ready rooms everything just works
 - Talking practised as seriously as hacking. Breaches are lost in meetings too
-- For me: I always wanted a course where hacker, analyst, developer and lawyer sit in same room and solve same incident together
 
 Links: https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst , https://tryhackme.com/ , https://terokarvinen.com/cyber-security/
