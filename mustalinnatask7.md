@@ -14,7 +14,7 @@ So this course is for that "multitool" person.
 - Own homelab. You build it first day and it grows every week. In the end you have own small SOC at home, not only a badge
 - Local AI. Run open models on own computer with python, use them for security work and then try to break them. Data stays in the lab
 
-Only Linux. Debian VMs and open source tools, no Windows. Same systems that run the servers on internet.
+Only Linux. Debian VMs and open source tool, same systems that run the servers on internet.
 
 Format: 14 weeks. Once a week 4 hours (short talk, long lab, discussion after). About 6 h homework in own lab. Group is 16-20 students working in pairs, one more attacker type and one more defender type, "purple pairs".
 
