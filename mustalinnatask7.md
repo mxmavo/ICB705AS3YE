@@ -39,26 +39,6 @@ After the course student can...
 4. Run local AI models, build own AI helper for security work and test how it can be attacked (prompt injection, data leak, bad model files)
 5. Explain security with money and normal words. Know what NIS2, GDPR, EU AI Act and ISO 27001 really want from company
 
-### Agenda
-
-Week 0 is the forest day. Then four parts: build the lab (weeks 1-4), break and defend (5-7), AI (8-10), business side (11-14). Every week also 30 min python "micro tool".
-
-| Week | Theme | Lab | Python |
-|---|---|---|---|
-| 1 | Start, threats today, build homelab | VirtualBox, Debian 13 VMs (attacker, target, log server), nftables firewall. Ollama on host, not in VM (VirtualBox gives no GPU to VM) | venv, git, jupyter |
-| 2 | Python for defenders | read SSH and web logs, find brute force | regex log parser -> json |
-| 3 | Network like attacker sees it | nmap, wireshark, zeek | scapy sniffer and port scanner (only own lab network) |
-| 4 | Hardening and identity | CIS benchmark for Debian, SSH keys, MFA, sudo and least privilege, PGP, password manager | script that checks local users, sudoers and password policy |
-| 5 | Web app security | OWASP top 10, Burp/ZAP against vulnerable shop app | small fuzzer for one form |
-| 6 | Linux attack and defence | weak SSH, privilege escalation (SUID, sudo misconfig), hashcat cracking, then detect it with auditd | auth.log and journald -> timeline |
-| 7 | SOC week | Wazuh or Elastic, Sigma rules converted with sigma-cli, alert "shift" | IOC enrich with threat intel API |
-| 8 | Local AI 1, models on own machine | Ollama, llama.cpp, quantization, how much VRAM for what model, test few small open models. Ollama API has no login, bind it to localhost | python client that summarizes log file with local model |
-| 9 | Local AI 2, AI helper for SOC | RAG with MITRE ATT&CK and own runbooks, agent that can query the SIEM, only read-only key | retrieval pipeline + test questions to catch hallucinations |
-| 10 | Attack the AI | OWASP top 10 for LLM, prompt injection, data poisoning, malicious model files (pickle), MITRE ATLAS | script that attacks own AI helper automatically |
-| 11 | Cloud and DevSecOps | open cloud bucket, secrets in git, IaC scan, SBOM in CI | pre-commit hook that stops secrets + same scan in CI (hook can be skipped with --no-verify) |
-| 12 | Incident response and forensics | ransomware case on Linux server, memory forensics with volatility 3 (make symbols for own kernel first), disk timeline | merge timelines from many sources |
-| 13 | GRC for humans | NIS2, GDPR, AI Act, ISO 27001, risk register, ransomware tabletop | risk calculator, finding -> euros |
-| 14 | Final | 24h purple CTF and demo day | show your best tool |
 
 ### Exercises
 
