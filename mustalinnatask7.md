@@ -62,6 +62,7 @@ Final project: "SOC in a box". Pair builds homelab that collects logs, detects a
 
 Not many frameworks but used properly.
 
+- Kybermittari (Traficom NCSC-FI) - Finnish free maturity model, based on NIST CSF and C2M2. Week 13 every pair measures fake company with it
 - MITRE ATT&CK - common language for attacks, every lab tagged with techniques
 - MITRE ATLAS - same idea but attacks against AI, week 10
 - MITRE D3FEND - defence side, every attack in writeup has also defence
