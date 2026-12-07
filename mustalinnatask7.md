@@ -100,37 +100,6 @@ Visitors
 - Journalist who "interviews" us in the tabletop like breach is real
 - CISO from small company who is whole security team alone, how to prioritise with no money
 
-Trips
-
-- Ferry to Tallinn, NATO CCDCOE (they run Locked Shields exercise)
-- Bank or telecom SOC, sit next to analyst few hours
-- Data center visit. Physical security, power, cooling, where the GPUs actually are
-- Disobey in Helsinki, whole class goes, everybody reports one talk
-
-Events
-
-- Lockpicking and badge cloning night
-- Phishing week, approved simulation for volunteer staff
-- Local AI build night. Pizza, GPUs, competition who makes best security helper on one laptop
-- Demo day with companies
-
-### Compared to IBM course and TryHackMe
-
-IBM Cybersecurity Analyst on Coursera has 14 courses, about 4 months with 10 h per week. Wide topics: OS, network, database, compliance, pentest, IR, forensics, Security+ prep. Capstone is case study of a real breach. One course is about generative AI for analyst work. (coursera)
-
-TryHackMe is browser labs ("rooms") and learning paths from beginner to red team. Gamified with streaks, leaderboard, king of the hill. New AI Security path. (tryhackme)
-
-What I take
-
-- from IBM: wide topics, compliance, career view
-- from TryHackMe: game feeling, weekly flags, KotH, vulnerable machines
-
-What is missing in both
-
-- working in team with different roles
-- roleplay and talking to business and law side
-- own infra, not only browser sandbox
-- running own local AI with python and attacking it
 
 ### Why like this
 
