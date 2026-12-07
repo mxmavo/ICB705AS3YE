@@ -103,4 +103,9 @@ Visitors
 - Homelab teaches troubleshooting. In ready rooms everything just works
 - Talking practised as seriously as hacking. Breaches are lost in meetings too
 
-Links: https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst , https://tryhackme.com/ , https://terokarvinen.com/cyber-security/
+
+
+## References
+- https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst
+- https://tryhackme.com/
+- https://terokarvinen.com/cyber-security/
